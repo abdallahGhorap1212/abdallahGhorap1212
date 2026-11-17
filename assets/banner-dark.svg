@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Abdallah Ghorap — Senior Backend Engineer, Laravel and FinTech">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="rgba(148,163,184,0.07)" stroke-width="1"/></pattern>
+    <radialGradient id="glow" cx="0.85" cy="0" r="0.6"><stop offset="0" stop-color="#34d399" stop-opacity="0.18"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="#0a0e13"/>
+  <rect width="1200" height="300" rx="18" fill="url(#g)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow)"/>
+  <g font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">
+    <rect x="48" y="52" width="232" height="30" rx="15" fill="#121a23" stroke="#223040"/>
+    <circle cx="68" cy="67" r="5" fill="#34d399"/>
+    <text x="82" y="72" font-size="14" fill="#b9c6d3">Now building <tspan font-weight="700" fill="#e7edf3">PayGate</tspan> · FinTech</text>
+    <text x="46" y="150" font-size="62" font-weight="700" fill="#e7edf3" letter-spacing="-1.5">Abdallah <tspan fill="#34d399">Ghorap</tspan></text>
+    <text x="48" y="192" font-size="25" fill="#b9c6d3">Senior Backend Engineer — Laravel &amp; FinTech</text>
+  </g>
+  <text x="48" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#8a9bad"><tspan fill="#34d399">$</tspan> building payment gateways · POS integration · wallets</text>
+  <text x="48" y="262" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#8a9bad">Cairo, Egypt · Remote-ready · 3+ years · 11K+ users served</text>
+  <g>
+    <rect x="712" y="40" width="452" height="232" rx="14" fill="#121a23" stroke="#223040"/>
+    <path d="M726 40h424a14 14 0 0 1 14 14v18H712V54a14 14 0 0 1 14-14z" fill="#17212c"/>
+    <line x1="712" y1="72" x2="1164" y2="72" stroke="#223040"/>
+    <circle cx="734" cy="56" r="5.5" fill="#ff5f57"/><circle cx="752" cy="56" r="5.5" fill="#febc2e"/><circle cx="770" cy="56" r="5.5" fill="#28c840"/>
+    <text x="790" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a9bad">api — zsh</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#b9c6d3"><text x="734" y="92" xml:space="preserve"><tspan fill="#34d399" font-weight="700">GET</tspan> <tspan fill="#e7edf3">/api/v1/engineers/abdallah</tspan></text><text x="734" y="110.5" xml:space="preserve"><tspan fill="#34d399">HTTP/1.1 200 OK</tspan> <tspan fill="#8a9bad">· 38ms</tspan></text><text x="734" y="129" xml:space="preserve">{</text><text x="734" y="147.5" xml:space="preserve">  <tspan fill="#60a5fa">"role"</tspan>: <tspan fill="#f5b14c">"Senior Backend Engineer"</tspan>,</text><text x="734" y="166" xml:space="preserve">  <tspan fill="#60a5fa">"now"</tspan>: <tspan fill="#f5b14c">"PayGate @ EbePayment"</tspan>,</text><text x="734" y="184.5" xml:space="preserve">  <tspan fill="#60a5fa">"stack"</tspan>: [<tspan fill="#f5b14c">"PHP 8"</tspan>, <tspan fill="#f5b14c">"Laravel"</tspan>, <tspan fill="#f5b14c">"MySQL"</tspan>, <tspan fill="#f5b14c">"Redis"</tspan>],</text><text x="734" y="203" xml:space="preserve">  <tspan fill="#60a5fa">"focus"</tspan>: [<tspan fill="#f5b14c">"FinTech"</tspan>, <tspan fill="#f5b14c">"Payments"</tspan>, <tspan fill="#f5b14c">"POS"</tspan>],</text><text x="734" y="221.5" xml:space="preserve">  <tspan fill="#60a5fa">"gateways"</tspan>: <tspan fill="#fb7185">10</tspan>, <tspan fill="#60a5fa">"tests"</tspan>: <tspan fill="#fb7185">5900</tspan>,</text><text x="734" y="240" xml:space="preserve">  <tspan fill="#60a5fa">"available"</tspan>: <tspan fill="#34d399">true</tspan></text><text x="734" y="258.5" xml:space="preserve">}</text></g>
+  </g>
+</svg>
