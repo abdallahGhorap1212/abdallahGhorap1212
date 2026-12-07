@@ -52,10 +52,10 @@ $signature = hash_hmac('sha256', $refNumber . (string) (float) $amount, $sharedS
 
 | Role | Company | Period |
 |---|---|---|
-| **Backend Developer (Laravel)** — 9 Laravel 11/13 platforms for Saudi clients, 5,900+ automated tests | Creative System (Contract) · Remote, KSA | 05/2026 – Present |
+| **Backend Developer (Laravel)** — 9 Laravel 11/13 platforms for Saudi clients, 5,900+ automated tests | Awamer Alshabaka – AAIT (Contract) · Remote, KSA | 05/2026 – 12/2026 |
 | **Backend Developer (Laravel)** — payment-integration platform, POS integration, developer docs | [PayGate · EbePayment](https://ebepayment.com) · Cairo | 04/2026 – Present |
-| **Backend Developer (Laravel)** — FinTech super-app: 11K+ users, 1K+ merchants, 8K+ transactions | [AlohaDot](https://alohadot.com/en) · Cairo | 07/2024 – Present |
-| **Backend Developer (Laravel)** — multi-country ride-hailing and delivery, 800+ routes, 6 gateways | oneLymo (Contract) · Remote | 12/2025 – 06/2026 |
+| **Backend Developer (Laravel)** — FinTech super-app: 11K+ users, 1K+ merchants, 8K+ transactions | [AlohaDot](https://alohadot.com/en) (one company with PayGate) · Cairo | 07/2024 – Present |
+| **Backend Developer (Laravel)** — multi-country ride-hailing and delivery, 800+ routes, 6 gateways | oneLymo – AlohaDot Group (Contract) · Remote | 12/2025 – 06/2026 |
 | **Backend Developer (Laravel, Part-Time)** — POS integrations, 25% faster APIs, SendGrid notifications | [Fly All Over](https://flyallover.com/) · USA, Remote | 04/2025 – 02/2026 |
 | **PHP Web Developer** — secure internal portals, 20–30% faster queries, mentored 2–3 juniors | Egyptian Armed Forces (Military Service) · Cairo | 07/2023 – 06/2024 |
 
