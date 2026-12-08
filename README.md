@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/abdallahghorap19/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:abdallahghorap8@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://wa.me/201157202565"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
+  <a href="https://wa.me/201228739657"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
   <a href="Abdallah_Ghorap_CV.pdf"><img alt="Download CV" src="https://img.shields.io/badge/Download-CV%20(PDF)-10B981?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
 </p>
 
