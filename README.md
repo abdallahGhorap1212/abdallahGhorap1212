@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Abdallah Ghorap — Senior Backend Engineer, Laravel &amp; FinTech" src="assets/banner-dark.svg" width="100%">
+  <img alt="Abdallah Ghorap — Software Engineer | Backend (PHP, Laravel) | FinTech &amp; Payment Systems" src="assets/banner-dark.svg" width="100%">
 </picture>
 
 <p align="center">
